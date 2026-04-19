@@ -1,0 +1,270 @@
+.themexhunt-aira-tabs {
+  display: flex;
+  gap: 8px;
+  margin: 0 0 22px;
+  flex-wrap: wrap;
+}
+
+.themexhunt-aira-tab {
+  appearance: none;
+  border: 0;
+  background: #0d5f9f;
+  color: #fff;
+  padding: 14px 18px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.themexhunt-aira-tab.is-active {
+  background: #0b477c;
+}
+
+.themexhunt-aira-panel[hidden] {
+  display: none !important;
+}
+
+.themexhunt-aira-title {
+  margin: 0 0 8px;
+  font-size: 42px;
+  line-height: 1.15;
+  color: #111;
+}
+
+.themexhunt-aira-subtitle {
+  margin: 0 0 26px;
+  color: #5c6772;
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 760px;
+}
+
+.themexhunt-aira-grid {
+  display: grid;
+  gap: 0 18px;
+}
+
+.themexhunt-aira-grid-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.themexhunt-aira-grid-1 {
+  grid-template-columns: 1fr;
+}
+
+.themexhunt-aira-grid > div {
+  margin-bottom: 18px;
+}
+
+.themexhunt-aira-form label {
+  display: block;
+  font-size: 15px;
+  line-height: 1.4;
+  color: #20262d;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.themexhunt-aira-form input,
+.themexhunt-aira-form select {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 14px;
+  border: 1px solid #d8dde3;
+  border-radius: 4px;
+  background: #fff !important;
+  font-size: 15px;
+  color: #1f2933;
+  box-sizing: border-box;
+}
+
+.themexhunt-aira-form input:focus,
+.themexhunt-aira-form select:focus {
+  outline: none;
+  border-color: #0b6aa8;
+  box-shadow: 0 0 0 1px #0b6aa8;
+}
+
+.themexhunt-aira-form select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: linear-gradient(45deg, transparent 50%, #46515c 50%), linear-gradient(135deg, #46515c 50%, transparent 50%);
+  background-position: calc(100% - 18px) calc(50% - 3px), calc(100% - 11px) calc(50% - 3px);
+  background-size: 7px 7px, 7px 7px;
+  background-repeat: no-repeat;
+  padding-right: 36px;
+}
+
+.themexhunt-aira-form select:disabled,
+.themexhunt-aira-form input:disabled {
+  background: #eef1f4 !important;
+  color: #7a8794;
+}
+
+.themexhunt-aira-help {
+  font-size: 12px;
+  color: #727f8b;
+  margin-top: 6px;
+  line-height: 1.5;
+}
+
+.themexhunt-aira-consents {
+  margin-top: 10px;
+  display: grid;
+  gap: 10px;
+}
+
+.themexhunt-aira-chk {
+  display: flex !important;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  margin-bottom: 0 !important;
+}
+
+.themexhunt-aira-chk input {
+  width: 16px;
+  height: 16px;
+  min-height: 16px;
+  margin-top: 2px;
+  padding: 0;
+}
+
+.themexhunt-aira-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+.themexhunt-aira-btn {
+  appearance: none;
+  border: 0;
+  background: #0d5f9f;
+  color: #fff;
+  padding: 13px 18px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.themexhunt-aira-btn:hover {
+  opacity: .95;
+}
+
+.themexhunt-aira-btn:disabled {
+  opacity: .65;
+  cursor: not-allowed;
+}
+
+.themexhunt-aira-btn-primary {
+  background: #0b4f86;
+}
+
+.themexhunt-aira-status {
+  font-size: 14px;
+  color: #5f6b76;
+}
+
+.themexhunt-aira-status.error {
+  color: #b00020;
+}
+
+.themexhunt-aira-status.ok {
+  color: #0d7a34;
+}
+
+.themexhunt-aira-result {
+  margin-top: 24px;
+}
+
+.themexhunt-aira-result-title {
+  margin: 0 0 10px;
+  font-size: 26px;
+  line-height: 1.25;
+}
+
+.themexhunt-aira-empty {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border: 1px solid rgba(0,0,0,.08);
+  background: rgba(0,0,0,.03);
+  border-radius: 8px;
+  color: #1a2530;
+  font-size: 14px;
+}
+
+.themexhunt-aira-tablewrap {
+  margin-top: 14px;
+  overflow-x: auto;
+  border: 1px solid #dfe4ea;
+  background: #fff;
+}
+
+.themexhunt-aira-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.themexhunt-aira-table th,
+.themexhunt-aira-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #e4e8ed;
+  text-align: left;
+  font-size: 13px;
+  vertical-align: top;
+}
+
+.themexhunt-aira-table th {
+  background: #f0f4f8;
+  text-transform: uppercase;
+  letter-spacing: .03em;
+  font-size: 12px;
+}
+
+.themexhunt-aira-disclaimer {
+  margin-top: 12px;
+  font-size: 12px;
+  color: #66737f;
+  line-height: 1.5;
+}
+
+.themexhunt-aira-cta {
+  margin-top: 14px;
+}
+
+.themexhunt-aira-demo {
+  display: inline-block;
+  background: #0b4f86;
+  color: #fff !important;
+  text-decoration: none;
+  padding: 12px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+@media (max-width: 767px) {
+  .themexhunt-aira-title {
+    font-size: 30px;
+  }
+
+  .themexhunt-aira-grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .themexhunt-aira-actions {
+    align-items: stretch;
+  }
+
+  .themexhunt-aira-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
